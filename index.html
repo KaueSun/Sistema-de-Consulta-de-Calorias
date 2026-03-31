@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NutriConsulta</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>NutriConsulta</h1>
+      <p>Pesquise alimentos e veja informações nutricionais</p>
+    </header>
+
+    <main class="search-box">
+      <input
+        type="text"
+        id="foodInput"
+        placeholder="Digite o nome do alimento"
+      />
+      <button id="searchBtn">Pesquisar</button>
+    </main>
+
+    <section id="message" class="message"></section>
+
+    <section id="result" class="result hidden">
+      <h2 id="foodName">Nome do alimento</h2>
+      <div class="cards">
+        <div class="card">
+          <span>Calorias</span>
+          <strong id="calories">0 kcal</strong>
+        </div>
+        <div class="card">
+          <span>Proteínas</span>
+          <strong id="protein">0 g</strong>
+        </div>
+        <div class="card">
+          <span>Carboidratos</span>
+          <strong id="carbs">0 g</strong>
+        </div>
+        <div class="card">
+          <span>Gorduras</span>
+          <strong id="fat">0 g</strong>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
